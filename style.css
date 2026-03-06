@@ -1,0 +1,44 @@
+:root { --orange: #FF7A00; --dark: #080808; }
+
+* { cursor: none !important; margin: 0; padding: 0; box-sizing: border-box; }
+
+body { background: var(--dark); color: #fff; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+
+/* FIX: DER CURSOR DARF KLICKS NICHT BLOCKIEREN */
+#cursor { 
+    width: 20px; height: 20px; background: var(--orange); border-radius: 50%; 
+    position: fixed; pointer-events: none; /* ESSENZIELL */
+    z-index: 10000; mix-blend-mode: difference;
+    top: 0; left: 0;
+}
+
+.nav-link {
+    text-transform: uppercase; font-size: 10px; font-weight: 900;
+    letter-spacing: 0.3em; color: #777; transition: 0.3s; position: relative;
+    background: none; border: none;
+    pointer-events: auto !important; /* SICHERSTELLEN DASS KLICKBAR */
+    cursor: none !important;
+}
+.nav-link:hover { color: #fff; }
+
+.section-container { width: 100%; min-height: 100vh; }
+.hidden-section { display: none !important; }
+.active-section { display: block !important; }
+
+.glass { 
+    background: rgba(255, 255, 255, 0.02); 
+    backdrop-filter: blur(20px); 
+    border: 1px solid rgba(255, 255, 255, 0.08); 
+}
+
+.hero-gradient {
+    background: radial-gradient(circle at 80% 20%, rgba(255, 122, 0, 0.12) 0%, rgba(8, 8, 8, 1) 60%);
+}
+
+.burger-png {
+    filter: drop-shadow(0 30px 60px rgba(0,0,0,0.8));
+    transform: rotate(-6deg);
+}
+
+@keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+.animate-marquee { display: flex; animation: marquee 25s linear infinite; }

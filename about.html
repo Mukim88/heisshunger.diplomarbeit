@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEISSHUNGER | About</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root { --orange: #FF7A00; --dark: #080808; }
+        * { box-sizing: border-box; }
+        body { background: var(--dark); color: white; font-family: 'Nunito Sans', sans-serif; }
+        .hero-gradient { background: radial-gradient(circle at 70% 20%, rgba(255, 122, 0, 0.1) 0%, rgba(8, 8, 8, 1) 70%); }
+        .glass { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        nav { width: 100%; height: 80px; padding: 0 50px; display: flex; align-items: center; justify-content: space-between; z-index: 100; }
+        .logo-img { height: 60px; width: auto; object-fit: contain; }
+        .nav-link { font-weight: 800; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.15em; transition: color 0.3s ease; }
+        .nav-link:hover, .nav-link.active { color: var(--orange); }
+    </style>
+</head>
+<body>
+    <nav class="fixed top-0 left-0 glass border-b border-white/5">
+        <div class="flex items-center gap-4">
+            <a href="index.html" class="flex items-center gap-4">
+                <img src="logo.png" alt="Logo" class="logo-img">
+            </a>
+        </div>
+        <div class="hidden md:flex items-center gap-10 absolute left-1/2 -translate-x-1/2">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link active">About</a>
+            <a href="quality.html" class="nav-link">Qualität</a>
+            <a href="contact.html" class="nav-link">Kontakt</a>
+        </div>
+        <div class="flex items-center"></div>
+    </nav>
+
+    <main class="hero-gradient min-h-screen pt-28">
+        <section class="max-w-7xl mx-auto px-10 py-16">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-[10px] font-bold uppercase tracking-[0.4em] text-white/40 mb-5">Heisshunger Crew</p>
+                    <h1 class="text-5xl lg:text-7xl font-black italic uppercase leading-[0.9]">Wir sind <span class="text-[#FF7A00]">Bruck.</span></h1>
+                    <p class="mt-8 text-sm uppercase tracking-wider text-gray-400 max-w-lg">Kein Schnickschnack, keine Tiefkühl-Ware. Wir bauen Smash-Burger mit Fokus auf Geschmack, Konsistenz und Tempo.</p>
+                </div>
+                <div class="glass rounded-[2.5rem] p-4">
+                    <img src="Team.jpeg" alt="Heisshunger Team" class="w-full h-[440px] object-cover rounded-[2rem] grayscale hover:grayscale-0 transition duration-700">
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-10 pb-24">
+            <div class="grid md:grid-cols-3 gap-6">
+                <article class="glass rounded-3xl p-8">
+                    <p class="text-[10px] tracking-[0.35em] uppercase text-white/30 mb-3 font-bold">Mission</p>
+                    <h2 class="text-2xl font-black uppercase italic mb-4">Direkt & Ehrlich</h2>
+                    <p class="text-sm text-gray-400 uppercase tracking-wide">Wir liefern starke Produkte ohne unnötige Komplexität.</p>
+                </article>
+                <article class="glass rounded-3xl p-8">
+                    <p class="text-[10px] tracking-[0.35em] uppercase text-white/30 mb-3 font-bold">Handwerk</p>
+                    <h2 class="text-2xl font-black uppercase italic mb-4">Frisch Gesmashed</h2>
+                    <p class="text-sm text-gray-400 uppercase tracking-wide">Jede Order wird live zubereitet, mit klaren Standards in jeder Schicht.</p>
+                </article>
+                <article class="glass rounded-3xl p-8">
+                    <p class="text-[10px] tracking-[0.35em] uppercase text-white/30 mb-3 font-bold">Standort</p>
+                    <h2 class="text-2xl font-black uppercase italic mb-4">Bruck an der Leitha</h2>
+                    <p class="text-sm text-gray-400 uppercase tracking-wide">Lokal verwurzelt, modern umgesetzt, kompromisslos beim Geschmack.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
