@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/apply-change.js": {
+      "maxDuration": 60
+    }
+  }
+}
